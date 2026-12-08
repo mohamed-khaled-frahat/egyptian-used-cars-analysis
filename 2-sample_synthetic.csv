@@ -1,0 +1,51 @@
+id,brand,model,title,year,km,transmission,fuel_type,body_type,price,area,governorate,car_age,price_band
+sample-001,Cupra,Leon,Cupra Leon 2026,2026,16099,Automatic,gas,suv,2357712,Hadayeq El Maadi,Cairo,0,2M+
+sample-002,Land Rover,Range Rover Sport,Land Rover Range Rover Sport 2023,2023,13046,Automatic,gas,suv,7824246,Touhk,Qalyubia,3,2M+
+sample-003,Renault,Logan,Renault Logan 2014,2014,161618,Manual,gas,sedan,346027,Smouha,Alexandria,12,Under 500k
+sample-004,Suzuki,Ertiga,Suzuki Ertiga 2015,2015,136275,Automatic,gas,sedan,102079,Abu Qir,Alexandria,11,Under 500k
+sample-005,Toyota,Fortuner,Toyota Fortuner 2025,2025,15602,Automatic,gas,suv,472630,Farafra,El Wadi El Gedid,1,Under 500k
+sample-006,Volkswagen,Tiguan,Volkswagen Tiguan 2010,2010,201700,Automatic,gas,suv,838957,Al Munib,Giza,16,500k-1M
+sample-007,Financed,Lanos,Financed Lanos 2017,2017,124866,Manual,gas,sedan,745265,Moharam Bek,Alexandria,9,500k-1M
+sample-008,Chery,A5,Chery A5 2020,2020,62379,Automatic,gas,sedan,1084753,Dakahlia,Dakahlia,6,1M-2M
+sample-009,Volvo,XC90,Volvo XC90 2020,2020,71209,Automatic,gas,suv,2763813,El Mansoura,El Mansoura,6,2M+
+sample-010,Chevrolet,N300,Chevrolet N300 2017,2017,121161,Manual,diesel,sedan,258004,Tagamo3 - New Cairo,Cairo,9,Under 500k
+sample-011,Chevrolet,Aveo,Chevrolet Aveo 2010,2010,252415,Manual,natural-gas,sedan,483398,Cairo,Cairo,16,Under 500k
+sample-012,Skoda,Octavia A4,Skoda Octavia A4 2003,2003,338008,Automatic,natural-gas,sedan,2956385,Saft El Laban,Giza,23,2M+
+sample-013,Mercedes,C 200,Mercedes C 200 2022,2022,39651,Automatic,gas,sedan,1737386,Delengat,Beheira,4,1M-2M
+sample-014,Citroën,C5,Citroën C5 2016,2016,107873,Automatic,gas,sedan,636258,Qena,Qena,10,500k-1M
+sample-015,Opel,Astra,Opel Astra 2008,2008,238617,Automatic,gas,sedan,540714,El Qanater El Khayreya,Qalyubia,18,500k-1M
+sample-016,Financed,Emgrand 7,Financed Emgrand 7 2015,2015,152899,Manual,gas,sedan,445003,Ismailia,Ismailia,11,Under 500k
+sample-017,Land Rover,Range Rover Sport,Land Rover Range Rover Sport 2021,2021,48483,Automatic,gas,sedan,5817645,Ezbet El Nakhl,Cairo,5,2M+
+sample-018,Disabled,Nubira 2,Disabled Nubira 2 2000,2000,369122,Automatic,gas,sedan,1301068,Red Sea,Red Sea,26,1M-2M
+sample-019,Hyundai,Elantra,Hyundai Elantra 2021,2021,101232,Automatic,natural-gas,sedan,501332,Qalyubia,Qalyubia,5,500k-1M
+sample-020,Kia,Sportage,Kia Sportage 2020,2020,66751,Automatic,gas,mpv,1235635,El Tagamoa El Khames,Cairo,6,1M-2M
+sample-021,Renault,Sandero Step Way,Renault Sandero Step Way 2017,2017,112324,Automatic,gas,suv,441162,Qalyubia,Qalyubia,9,Under 500k
+sample-022,Mitsubishi,Pajero,Mitsubishi Pajero 2014,2014,233960,Automatic,gas,suv,599629,Boulak Al Dakror,Giza,12,500k-1M
+sample-023,Mercedes,E 230,Mercedes E 230 2008,2008,259318,Automatic,gas,sedan,1003650,Abu Qir,Alexandria,18,1M-2M
+sample-024,BMW,318,BMW 318 2017,2017,132451,Automatic,natural-gas,sedan,2882980,Abu Qir,Alexandria,9,2M+
+sample-025,Skoda,Octavia A4,Skoda Octavia A4 2008,2008,245259,Manual,gas,sedan,197410,Roshdy,Alexandria,18,Under 500k
+sample-026,Disabled,Verna,Disabled Verna 2006,2006,277876,Manual,gas,sedan,240829,Ard El Lewa,Giza,20,Under 500k
+sample-027,Disabled,3008,Disabled 3008 2021,2021,69002,Automatic,gas,suv,403838,Zezenia,Alexandria,5,Under 500k
+sample-028,Hybrid,ID ERA 9X,Hybrid ID ERA 9X 2026,2026,7127,Automatic,hybrid,suv,3663850,El Qanater El Khayreya,Qalyubia,0,2M+
+sample-029,Volkswagen,Passat,Volkswagen Passat 2012,2012,198401,Automatic,diesel,sedan,288462,Waboor Elmayah,Alexandria,14,Under 500k
+sample-030,Hyundai,Accent,Hyundai Accent 2000,2000,344337,Automatic,gas,sedan,1592498,Upper Egypt,Cairo,26,1M-2M
+sample-031,Renault,Megane,Renault Megane 2004,2004,302552,Automatic,gas,sedan,591488,El Mahalla El Kubra,Gharbia,22,500k-1M
+sample-032,Mitsubishi,Lancer Crystala,Mitsubishi Lancer Crystala 2000,2000,387208,Manual,gas,sedan,656052,Gazirat Ad Dahab,Giza,26,500k-1M
+sample-033,Toyota,Corolla,Toyota Corolla 2020,2020,61327,Automatic,gas,sedan,5362657,Dakahlia,Dakahlia,6,2M+
+sample-034,Skoda,Octavia A4,Skoda Octavia A4 2001,2001,350646,Manual,gas,sedan,175780,Quesna,Monufia,25,Under 500k
+sample-035,Kia,Xceed,Kia Xceed 2025,2025,4673,Automatic,gas,suv,1507311,Sharqia,Sharqia,1,1M-2M
+sample-036,Mini,Cooper,Mini Cooper 2016,2016,112922,Automatic,gas,hatchback,1884703,Faisal,Giza,10,1M-2M
+sample-037,Kia,K3,Kia K3 2023,2023,0,Automatic,gas,sedan,449829,Sadat City,Monufia,3,Under 500k
+sample-038,Renault,Logan MCV,Renault Logan MCV 2010,2010,228737,Automatic,gas,sedan,258951,Abu Zabal,Qalyubia,16,Under 500k
+sample-039,BMW,730,BMW 730 2021,2021,84433,Automatic,gas,sedan,2339230,Banha,Qalyubia,5,2M+
+sample-040,Jeep,Renegade,Jeep Renegade 2016,2016,160091,Automatic,gas,suv,1164661,Zahraa Al Maadi,Cairo,10,1M-2M
+sample-041,Nissan,Sunny,Nissan Sunny 2000,2000,363842,Manual,natural-gas,sedan,699117,,Unknown,26,500k-1M
+sample-042,Mercedes,C 180,Mercedes C 180 2012,2012,176423,Automatic,gas,sedan,1428104,Al Amireya,Cairo,14,1M-2M
+sample-043,Electric,Vistiq,Electric Vistiq 2026,2026,0,Automatic,electric,suv,3364212,Upper Egypt,Cairo,0,2M+
+sample-044,Peugeot,406,Peugeot 406 1998,1998,393825,Manual,gas,sedan,1787116,Kafr el-Dawwar,Beheira,28,1M-2M
+sample-045,BMW,X3,BMW X3 2021,2021,74459,Automatic,gas,suv,3564925,Al Marj,Cairo,5,2M+
+sample-046,Mini,Cooper,Mini Cooper 2021,2021,77784,Automatic,gas,hatchback,2383255,Etay al-Barud,Beheira,5,2M+
+sample-047,Citroën,C Elysee,Citroën C Elysee 2024,2024,16958,Automatic,gas,sedan,595131,Madinaty,Cairo,2,500k-1M
+sample-048,Mitsubishi,Lancer EX Shark,Mitsubishi Lancer EX Shark 2016,2016,143945,Automatic,gas,sedan,655506,Qalyub,Qalyubia,10,500k-1M
+sample-049,Skoda,Octavia A4,Skoda Octavia A4 2004,2004,308495,Automatic,gas,sedan,846775,El Bashayer,Giza,22,500k-1M
+sample-050,Citroën,C5,Citroën C5 2023,2023,42013,Automatic,gas,suv,420474,Gamasa,Dakahlia,3,Under 500k

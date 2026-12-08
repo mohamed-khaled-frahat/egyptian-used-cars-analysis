@@ -1,0 +1,12 @@
+# Raw market data is not published: the listings belong to the marketplace
+# and to the people who posted them. Only the synthetic sample ships.
+egypt_used_cars_raw.csv
+*.xlsx
+*.xls
+*.csv
+!sample_synthetic.csv
+
+# Office / OS noise
+~$*
+.DS_Store
+Thumbs.db
